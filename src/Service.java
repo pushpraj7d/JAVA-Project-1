@@ -1,4 +1,4 @@
-public class Service {
+public class Service{
     private int id;
     private String name;
     private int price;
@@ -7,6 +7,14 @@ public class Service {
         this.id = id;
         this.name = name;
         this.price = price;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public void setName(String name) {
+        this.name = name;
     }
 
     public int getId() {
@@ -23,13 +31,5 @@ public class Service {
 
     public void setPrice(int price) {
         this.price = price;
-    }
-
-    public String getName() {
-        return name;
-    }
-
-    public void setName(String name) {
-        this.name = name;
     }
 }

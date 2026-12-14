@@ -1,20 +1,20 @@
-public class Coustomer {
+public class Coustomer{
     String name;
     String carNumber;
     String carType;
 
-    public Coustomer(String name, String carType, String carNumber) {
+    public Coustomer(String name, String carNumber, String carType) {
         this.name = name;
-        this.carType = carType;
         this.carNumber = carNumber;
-    }
-
-    public String getCarType() {
-        return carType;
-    }
-
-    public void setCarType(String carType) {
         this.carType = carType;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public void setName(String name) {
+        this.name = name;
     }
 
     public String getCarNumber() {
@@ -25,11 +25,11 @@ public class Coustomer {
         this.carNumber = carNumber;
     }
 
-    public String getName() {
-        return name;
+    public String getCarType() {
+        return carType;
     }
 
-    public void setName(String name) {
-        this.name = name;
+    public void setCarType(String carType) {
+        this.carType = carType;
     }
 }
