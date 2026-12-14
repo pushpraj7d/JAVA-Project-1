@@ -38,26 +38,28 @@ public class App {
 
                 System.out.println("Select Service ID: ");
                 int choice = sc.nextInt();
-                if(choice==0){
-                    break;
-                }
-                if(choice <1 || choice > services.length){
+
+                if(choice <0 || choice > services.length){
                     System.out.println("Invalid Service Slection");
                     break;
                 }
-                selected[choice-1] = true;
-                System.out.println("Service Added:"+ services[choice-1].getName());
 
                 int total = BillCalculator.calculateTotal(services,selected);
-                //Final Billing
-                System.out.println("-------Final Bill--------");
-                System.out.println("Coustomer: "+coustomer.getName());
-                System.out.println("Car Number: "+coustomer.getCarNumber());
-                System.out.println("Car Type: "+coustomer.getCarType());
-                System.out.println("\nServices Avialed :");
+                if(choice==0){
+                    //Final Billing
+                    System.out.println("-------Final Bill--------");
+                    System.out.println("Coustomer: " + coustomer.getName());
+                    System.out.println("Car Number: " + coustomer.getCarNumber());
+                    System.out.println("Car Type: " + coustomer.getCarType());
+                    System.out.println("\nServices Avialed :");
 
-                //Output
-                System.out.println(total);
+                    //Output
+                    System.out.println("Your total bill is : " + total);
+                    break;
+                }
+                System.out.println("Service Added:"+ services[choice-1].getName());
+
+                selected[choice-1] = true;
             }
         }
 
